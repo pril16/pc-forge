@@ -22,10 +22,18 @@
       content="black-translucent"
     />
     <title>PC Forge · Мастерская</title>
-    <script type="module" crossorigin src="./assets/index-B8OCKGaq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CcSI1moR.css">
+    <script type="module" crossorigin src="./assets/index-DWcbRjsL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B8QilS8q.css">
   </head>
   <body style="margin: 0; background: #091828">
-    <div id="root"></div>
+    <style>
+#rotate{display:none}
+@media (orientation:portrait){
+#root{visibility:hidden!important;pointer-events:none}
+#rotate{position:fixed;inset:0;display:grid;place-items:center;align-content:center;gap:24px;padding:10vw;background:#091828;color:white;font:600 20px/1.4 system-ui;text-align:center;z-index:2147483647}
+}
+</style>
+<div id="rotate" role="status"><svg width="84" height="84" viewBox="0 0 64 64" stroke="#62c9ff" stroke-width="3" fill="none"><rect x="11" y="21" width="42" height="22" rx="4" transform="rotate(-35 32 32)"/><path d="M5 30A27 27 0 0 1 36 5l-7-4m7 4-6 7M59 34A27 27 0 0 1 28 59l7 4m-7-4 6-7"/></svg>Поверните устройство горизонтально, чтобы продолжить игру</div>
+<div id="root"></div>
   </body>
 </html>
